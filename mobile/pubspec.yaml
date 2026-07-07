@@ -1,0 +1,52 @@
+name: rabesh
+description: Rabesh — marketplace for used automotive parts (Customer & Delivery Driver app).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Networking
+  dio: ^5.7.0
+
+  # Routing
+  go_router: ^14.6.2
+
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # Local persistence (Sanctum token + user)
+  shared_preferences: ^2.3.3
+
+  # i18n / formatting (version pinned by flutter_localizations)
+  intl: ^0.20.2
+
+  # Images
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+
+  # Maps (live delivery tracking, FR-9.3)
+  google_maps_flutter: ^2.9.0
+
+  # Push notifications (FCM, mirrors in-app notifications)
+  firebase_messaging: ^15.1.5
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
